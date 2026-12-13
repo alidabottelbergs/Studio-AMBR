@@ -129,7 +129,7 @@ img {
           rgba(247, 243, 238, 0.8) 45%,
           rgba(247, 243, 238, 0.12) 100%
       ),
-      url("../Pictures/AmberVanherle.jpeg") center/cover no-repeat;
+      url("../Pictures/AmberVanherle.webp") center/cover no-repeat;
 }
 
 .hero-content {
@@ -707,7 +707,7 @@ img {
               rgba(247, 243, 238, 0.78),
               rgba(247, 243, 238, 0.78)
           ),
-          url("../Pictures/AmberVanherle.jpeg") center/cover no-repeat;
+          url("../Pictures/AmberVanherle.webp") center/cover no-repeat;
   }
 
   .hero-content {
